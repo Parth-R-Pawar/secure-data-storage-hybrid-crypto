@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+keys/
+auth/users.json
+cloud_storage/encrypted_files/
+cloud_storage/encrypted_keys/
+cloud_storage/hashes/
+*.enc
+*.log
+.env
